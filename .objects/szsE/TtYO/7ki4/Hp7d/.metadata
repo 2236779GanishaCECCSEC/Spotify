@@ -1,0 +1,13 @@
+﻿{
+  "Name": "New playlist",
+  "Type": "Element",
+  "Id": "Hp7dKz6SM0mAaJI5UP_ZNw",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/Hp7dKz6SM0mAaJI5UP_ZNw",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "Created": "2026-02-25T11:56:32.5863019Z",
+  "Updated": "2026-02-25T11:56:32.5863019Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

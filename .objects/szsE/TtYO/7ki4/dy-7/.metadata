@@ -1,0 +1,14 @@
+﻿{
+  "Name": "More options for Lakshy…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "dy-7lda5dkyIoCK-0RvrEA",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/dy-7lda5dkyIoCK-0RvrEA",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "Created": "2026-02-25T12:15:04.9749529Z",
+  "Updated": "2026-02-25T12:15:04.9749529Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

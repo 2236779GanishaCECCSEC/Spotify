@@ -1,0 +1,14 @@
+﻿{
+  "Name": "editable text Add an op…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "u0eg5M7BzESj6Wu4pNUQfw",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/u0eg5M7BzESj6Wu4pNUQfw",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/CP3BoiUxskaCLeA8hNeRNA",
+  "Created": "2026-02-25T11:00:09.9743838Z",
+  "Updated": "2026-02-25T11:00:09.9743838Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

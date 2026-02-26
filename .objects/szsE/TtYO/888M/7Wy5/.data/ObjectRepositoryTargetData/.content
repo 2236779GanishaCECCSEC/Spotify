@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mhDaI2u43EeqU6mpUE815Q" Reference="DYPvkBonIU-4vf0vScaosw/7Wy5yIenIEirFs1dcQuPfQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="90978e88-008c-49db-b427-6786c935671f" DesignTimeRectangle="606, 324, 48, 48" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify - Web Player: Music for everyone' role='document' /&gt;&lt;ctrl name='Inner peace ☮️' role='row' /&gt;&lt;ctrl name='Play Inner peace ☮️' role='cell' /&gt;&lt;ctrl name='Play Inner peace ☮️' role='push button' /&gt;" Guid="e7e8f236-b40f-462b-b9f2-2c16b832213e" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0228142d37500dcfb3ad5b1edfd26011.jpg" xmlns="">0FVTv4OT-G0ehfoxoS4fKEA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Go back",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "dK1ZrOx1D0qA0KXIkxc4wA",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/dK1ZrOx1D0qA0KXIkxc4wA",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "Created": "2026-02-25T13:57:56.9700293Z",
+  "Updated": "2026-02-25T13:57:56.9700293Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

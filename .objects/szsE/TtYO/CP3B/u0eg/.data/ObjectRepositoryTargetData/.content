@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Qs2azHmL4UmhXxRoPGgIGA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="1b4aa187-8226-4c19-a17f-2a483e50e2d9" DesignTimeRectangle="766, 375, 280, 124" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Inner Peace - playlist by gae | Spotify' role='document' /&gt;&lt;ctrl name='Add an optional description' role='editable text' /&gt;" Guid="6ccdfc69-fbc9-44cb-b467-763db2a37610" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="15c496ba3f28c2b403abcae75e40b02f.jpg" xmlns="">0uauIs2UwzU2D1Y_LZJ2eSg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

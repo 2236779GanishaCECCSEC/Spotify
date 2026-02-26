@@ -1,0 +1,14 @@
+﻿{
+  "Name": "combo box What do you w…",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "VpL3eS5-DU25RXLMExzdvQ",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/VpL3eS5-DU25RXLMExzdvQ",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "Created": "2026-02-25T11:42:55.8002446Z",
+  "Updated": "2026-02-25T11:42:55.8002446Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

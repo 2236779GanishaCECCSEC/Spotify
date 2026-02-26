@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Inner Peace",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "AgfGC9X-Xka8GI_8Qgy-UQ",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/AgfGC9X-Xka8GI_8Qgy-UQ",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "Created": "2026-02-25T11:51:20.1120302Z",
+  "Updated": "2026-02-25T11:51:20.1120302Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

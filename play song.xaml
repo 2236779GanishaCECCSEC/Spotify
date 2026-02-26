@@ -1,0 +1,411 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="play_song" this:play_song.ReportArg="0" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:ar="clr-namespace:atuipath_utilities.Report;assembly=atuipath_utilities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:ra="clr-namespace:ReporterForUiPath.Activities;assembly=ReporterForUiPath.Activities" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="ReportArg" Type="InArgument(x:Int32)" />
+    <x:Property Name="get" Type="InArgument(sd:DataTable)" />
+  </x:Members>
+  <sap2010:ExpressionActivityEditor.ExpressionActivityEditor>C#</sap2010:ExpressionActivityEditor.ExpressionActivityEditor>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>ReporterForUiPath.Activities</x:String>
+      <x:String>atuipath_utilities.Report</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>ReporterForUiPath.Enums</x:String>
+      <x:String>Newtonsoft.Json.Linq</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>System.Dynamic</x:String>
+      <x:String>System.Collections.Specialized</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>ReporterForUiPath.Activities</AssemblyReference>
+      <AssemblyReference>atuipath_utilities</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>Microsoft.PowerShell.Commands.Diagnostics</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.FileVersionInfo</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.PerformanceCounter</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.Process</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.DiagnosticSource</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.TraceSource</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.EventLog</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.TextWriterTraceListener</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.Private.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>ReporterForUiPath</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>System.Collections.Specialized</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Text.Json</AssemblyReference>
+      <AssemblyReference>System.Windows.Forms.Design</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="833,4731" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="get" />
+      <Variable x:TypeArguments="x:String" Name="Search3" />
+      <Variable x:TypeArguments="x:String" Name="suiteIdLocal" />
+      <Variable x:TypeArguments="x:String" Name="testIdLocal" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="reportIdLocal" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Assign sap:VirtualizedContainerService.HintSize="488,175" sap2010:WorkflowViewState.IdRef="Assign_1">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:Int32">
+          <CSharpReference x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="CSharpReference`1_3">reportIdLocal</CSharpReference>
+        </OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:Int32">
+          <CSharpValue x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="CSharpValue`1_8">ReportArg</CSharpValue>
+        </InArgument>
+      </Assign.Value>
+    </Assign>
+    <If sap:VirtualizedContainerService.HintSize="488,459" sap2010:WorkflowViewState.IdRef="If_1">
+      <If.Condition>
+        <InArgument x:TypeArguments="x:Boolean">
+          <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_9">reportIdLocal==0</CSharpValue>
+        </InArgument>
+      </If.Condition>
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,226" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ra:CreateReport ContinueOnError="{x:Null}" DisplayName="Create Report" sap:VirtualizedContainerService.HintSize="416,162" sap2010:WorkflowViewState.IdRef="CreateReport_1" ReportName="Song Playing">
+            <ra:CreateReport.ReportLocation>
+              <InArgument x:TypeArguments="x:String">
+                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_10">System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), @"C:\Users\Testing\Documents\UiPath\Spotify\Reports")</CSharpValue>
+              </InArgument>
+            </ra:CreateReport.ReportLocation>
+            <ra:CreateReport.isCreated>
+              <OutArgument x:TypeArguments="x:Int32">
+                <CSharpReference x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="CSharpReference`1_4">reportIdLocal</CSharpReference>
+              </OutArgument>
+            </ra:CreateReport.isCreated>
+          </ra:CreateReport>
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,94" sap2010:WorkflowViewState.IdRef="Sequence_4">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </If.Else>
+    </If>
+    <ra:StartSuite ContinueOnError="{x:Null}" DisplayName="Start Suite" sap:VirtualizedContainerService.HintSize="488,118" sap2010:WorkflowViewState.IdRef="StartSuite_1" SuiteName="Song Playing">
+      <ra:StartSuite.ReportId>
+        <InArgument x:TypeArguments="x:Int32">
+          <CSharpValue x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="CSharpValue`1_11">reportIdLocal</CSharpValue>
+        </InArgument>
+      </ra:StartSuite.ReportId>
+      <ra:StartSuite.suiteId>
+        <OutArgument x:TypeArguments="x:String">
+          <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_5">suiteIdLocal</CSharpReference>
+        </OutArgument>
+      </ra:StartSuite.suiteId>
+    </ra:StartSuite>
+    <ar:startTest sap:VirtualizedContainerService.HintSize="488,279" sap2010:WorkflowViewState.IdRef="startTest_1" str_in_testName="Song Playing">
+      <ar:startTest.int_in_ReportId>
+        <InArgument x:TypeArguments="x:Int32">
+          <CSharpValue x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="CSharpValue`1_12">reportIdLocal</CSharpValue>
+        </InArgument>
+      </ar:startTest.int_in_ReportId>
+      <ar:startTest.str_in_SuiteId>
+        <InArgument x:TypeArguments="x:String">
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_13">suiteIdLocal</CSharpValue>
+        </InArgument>
+      </ar:startTest.str_in_SuiteId>
+      <ar:startTest.str_out_TestId>
+        <OutArgument x:TypeArguments="x:String">
+          <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_6">testIdLocal</CSharpReference>
+        </OutArgument>
+      </ar:startTest.str_out_TestId>
+    </ar:startTest>
+    <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="488,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
+    <ui:ReadRange Range="{x:Null}" AddHeaders="True" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="488,227" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="Sheet1">
+      <ui:ReadRange.DataTable>
+        <OutArgument x:TypeArguments="sd:DataTable">
+          <CSharpReference x:TypeArguments="sd:DataTable" sap2010:WorkflowViewState.IdRef="CSharpReference`1_1">get</CSharpReference>
+        </OutArgument>
+      </ui:ReadRange.DataTable>
+      <ui:ReadRange.WorkbookPath>
+        <InArgument x:TypeArguments="x:String">
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_4">@"C:\Users\Testing\Documents\UiPath\Spotify\SpotifyData.xlsx"</CSharpValue>
+        </InArgument>
+      </ui:ReadRange.WorkbookPath>
+    </ui:ReadRange>
+    <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="488,149" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+      <ui:MultipleAssign.AssignOperations>
+        <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">
+                <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_2">Search3</CSharpReference>
+              </OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">
+                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_5">get.Rows[0]["Search3"].ToString()</CSharpValue>
+              </InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+        </scg:List>
+      </ui:MultipleAssign.AssignOperations>
+    </ui:MultipleAssign>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Spotify Free(3)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="488,3178" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" ScopeGuid="c7e6130d-8c10-4d69-a8fd-e2d608a910ab" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,2932" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'combo box What do you w…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,250" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="c7e6130d-8c10-4d69-a8fd-e2d608a910ab" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CVScreenId="a76e8b47-5e4c-4883-a6b4-9991b0312c57" ContentHash="kRvAkNud7UakPqWcx_DA0w" CvTextArea="645, 31, 195, 18" CvTextArgument="What do you want to play?" CvType="Text" DesignTimeRectangle="599, 15, 474, 48" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Bhakti Song - playlist by gae | Spotify' role='document' /&gt;&lt;ctrl name='What do you want to play?' role='combo box' /&gt;" Guid="3728fbb2-0317-4f2e-afba-37628658b4f5" InformativeScreenshot="50a40fa588dc1011ab3d74877edbcb07.jpg" Reference="DYPvkBonIU-4vf0vScaosw/vjfgESAy4kiSscwPJGqitA" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.Text>
+                <InArgument x:TypeArguments="x:String">
+                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_7">Search3 + "[k(enter)]"</CSharpValue>
+                </InArgument>
+              </uix:NTypeInto.Text>
+            </uix:NTypeInto>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="452,179" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info">
+              <ui:LogMessage.Message>
+                <InArgument x:TypeArguments="x:Object">
+                  <CSharpValue x:TypeArguments="x:Object" sap2010:WorkflowViewState.IdRef="CSharpValue`1_21">"Song search"</CSharpValue>
+                </InArgument>
+              </ui:LogMessage.Message>
+            </ui:LogMessage>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'grouping'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,198" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c7e6130d-8c10-4d69-a8fd-e2d608a910ab" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="dI51WLuBI0S14PQW-_78ew" DesignTimeRectangle="376, 215, 450, 226" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' /&gt;&lt;ctrl name='Top result' role='pane' /&gt;&lt;ctrl idx='8' role='grouping' /&gt;" Guid="3db25b19-ad27-4a28-9c6a-ef732cf321c3" InformativeScreenshot="bc9ad9ba808100bcec57d174979254ef.jpg" Reference="DYPvkBonIU-4vf0vScaosw/RevkkD4700WCOXgYIEUhow" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Play'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,198" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c7e6130d-8c10-4d69-a8fd-e2d608a910ab" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="6282af6a-56db-4cbd-b6ce-0f07da3be76a" ContentHash="INeMBdwez0Ce9PDq6KDt9A" CvElementArea="374, 351, 62, 61" CvType="Icon" DesignTimeRectangle="376, 355, 57, 57" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Radhe Radhe Barsane Wali Radhe - Single by Vipul | Spotify' role='document' /&gt;&lt;ctrl name='Radhe Radhe Barsane Wali Radhe - Single by Vipul | Spotify' role='grouping' /&gt;&lt;ctrl name='Play' role='push button' /&gt;" Guid="a8cd9cb2-94f3-4878-8158-a45ba11d4476" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAD0AAAA9CAYAAAAeYmHpAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAhFSURBVGhD3VvbbxTXGR/bONi5ECDF3p0531mcBLDxZe/GN4xdB9uldYwD3rWNsXmomrYSVaUKKrV5aMJT1FSp6ENapUQtfUFxkBJIoKC0CrkpJFHiJoT+Ob/qO2dmPTuza9a7s7704advvtk5l9/8vvOdy9iGNBPIwUpAhl3geyX7cUgzrq2DTeobTDTiQp5vvwy2Dkr34wrckHO9WXxDO9xZvrGKVW+rRGsmIUUcUiZBI/2InB2DfPVZyLemIe/MQX69AHl/EfK7M/r6zinIpWn9zNlRyJEByKcTuo6cWrHArMGE99rKslVKuRT3+eF8RXO+lUREJiH3dyMyMwx58TjkZ6ch75+B/G8Z+GQekYuTkNkhRDrSkNJpP1/BcnyjkPyOZZDr2ueH2U9AtiQh+3shz49Dvj8L+d2in0QluDULeX4Msq8X1MIv2FEuBrLtWnw7vFeHm3Qe9iYge3shz41D/nvO39mgcZvJj0P29Crl3WTWAkOaMUTMGEq1xNcUA7UmIU8NQb6dKT+Ey8XSNCgzBGpLgWzVHUVLsQYT0YqWaCMJRDiUXzwG+fEpf4fWC3dP6z709uiEp0iVZg0Zjq5Izyq6fQWXz+Pp2ADkpecg7wU8bssEvT4FOdIPElpFCkdtW9w3dIa2Ca+GJxOQU4OIXDnpa3jDceUkaKwfZLnJFYcnkelx60NLApGpQcg3NyFhG3R1GjTaDzJZ2dWhSVs2abUKY2uT5fs8hn94eHMq7MVSBnK4D9Kyo5OTnLL5vsreegoqYCkO2d+jx7C3gU0KuvwcKH1IK65mG791ZW9nTnb5rSmdITdJ0ioZr0xAPpW0h2c0b6hKJu1LWE4W3xvX8/BGTkvlgtfzZ4YVQR94TGtlNdGc5djv7UGEFx7eCrcCeLF0LYNIT7ciymq7rT1Pe9AShzw3tv4rrSDx7aIemuEuHwwtu451neFievOwHmvpaoIF+9cs5FCPza0rZw2et1jdnKWY3tF4K9mKWF6EvKDVJltltjq87QGu7P6k3h56K9iK4IOKGzOIpNM6tFltJs3Mc2DS2cHg98Mbic/nIX86ssLRS1qKLhCfVngLVgD6ZgG7zqcRfmdyYxIjJ7RLU/nhTaHOlbcgo/qIx1uwAlgfZ7Ft7w5sizyGHc93QXy6AUPn1gwondYcQ51O9tagZ3oDV8O6k0HdE40wDAO1j9Sjft9O7H6pT0WA99mqgRdYvNBy5mm37JGzR/0FKoSbtEKNgdrHHkJDdwhNb6zTLPHFacgXxt3Z285qjD9O+AtUCB9pB7U1qH18Ox6eeArmzSpvaDiq/jLpzt7OmO6EfCv47WNR0i7ydXsa8fgvEhB3q7cgUvttS/PU4W3a2ftO8EnmgaRd5Ov378ITrxwBLVdwXl4M17OQ7UlnymKlNdTuxPtwhSiZtI2ahm1oHCI0XR4H/SdA8u9lQSnO4EppF2lewXgfrhDWh9k1kXZQt7sBO3+ZgPgyoK3tzRlQn01ahDpA4Q6wVd+WvA9XCOvDtSnNqKmvRV3zw9jx40710rx1loWbWUWaeRpMWCvdsfHhXVeD2t0NaBwU2POn74O+nvfVVzY4vJOsdAcr3a7YK8X5i6L34QpREumaGjV3b483YddvDkF8OuOrp1LQ9QxEWxzMdyW8Weml9Z+yOHE91LZbhXL43Slf+UBw/wxo6SSIOnV4a6U15Ks/8heoEEVJ19WoNfmjJ/ah6e/joGru7L5ZAL32bI6nJh3WDp19xl+gQhQizYuRxtEIvveHI6CvAhy3xaCWoWMqmjVpm7AVOggaOeQvUCHcpGserUdDn4mdv07D+iigrFwKPpqDmDuc42lQuF2NaYWno4Ef+VqfZFHX/Ai2x/Zgx8+jCF877num6rg9C0qmbJ6e8BaiHfJisJsOXlLu/FUKTX8bA90Lfkp8IPgQ4Y3jENYKTxXezF5ZswOUHfAX3Mr4fB70s2HNz+ZpiNBB5KE9qk4afIW3ItTBYAYizvPzCkdNWsluW9EOOh/8YcKGYHkRdGE8nx+T5mzmfgsW/9Cbgry9xdXmBckHs7D6Uvn8VpS2bzq2pQN0bour/e0i6KVxO4Hl8zOs5jZYIRfYNw9CHEqopZuvsq0A3oO/m4GIxjQfDz+DL4R9I89SO8R0P+TddVgxBY17ixALvBgpwCvEpJtbVxRW1uW3dkL8btRf6SYHvXwMVkuHn4/tK6WLgsO8JwF6PdivHtUE/eM4RGunn4sLhslvorkVRa3ZCjGcgrxS5WPaAEDXpmF2dhXm4bIGx7kI63gvakUbxGg36OomTmz/nIE4nNR99vbfYw0rZMf8g6zZBnG0G7R0wt/gBoOuT8MaSMCyeB4u0n+XzWVv502s6pttsI6kQZc3YKdUBGoMd0VzCq/af9u3s7cLju+17t9TMdDvj9l/oe/vSNXBbd5bBL38A4gDnLTW1n87vMtASzvEwoBKHmr7th7kuQ1uixceCwOwnuRDgQJ9ewAMs/kArNABWLZdq2+lYxAvjkG+PwO5bP9vhrezlYLrXF5Qa2luS0Q5QxfuTym+oW6oN1CZFYMJtaORN7L6Tx5YEW/n1wqug+u6kQFdGIPVx8nKUaxwP0qxhtm8X7FfQWW+leyC+MkR0F8nQbey6nxKfjGvP5d6SbnBocvP8LNc5vYM6NIkrOcHYcW6irZXjp8L76rYVBTWbD/ohaOgP0+Arp7QOeC9DOhmVn1qUdfXp0FvngC9NgH67VGIuX6YiahStWC9FVpb6XVC+ACs1g6YySisnpgCkzP5nsUdKlCmCsgjrd+E+4F8///ldyPctE9d5Nt9Ht9rt/bv/wMyim+OETIdigAAAABJRU5ErkJggg==" InformativeScreenshot="f5c7b66f9b4337ae04d756e964e71bf9.jpg" Reference="DYPvkBonIU-4vf0vScaosw/v4f5cpNKy0WTo70A3ymj1Q" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NCheckState DisplayName="Check App State 'Player controls'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="452,1591" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="c7e6130d-8c10-4d69-a8fd-e2d608a910ab" Version="V5">
+              <uix:NCheckState.IfExists>
+                <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,621" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,179" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info">
+                    <ui:LogMessage.Message>
+                      <InArgument x:TypeArguments="x:Object">
+                        <CSharpValue x:TypeArguments="x:Object" sap2010:WorkflowViewState.IdRef="CSharpValue`1_14">"Song played successfully"</CSharpValue>
+                      </InArgument>
+                    </ui:LogMessage.Message>
+                  </ui:LogMessage>
+                  <ar:passedStep sap:VirtualizedContainerService.HintSize="416,378" sap2010:WorkflowViewState.IdRef="passedStep_1" str_in_actualStep="Song playing" str_in_expectedStep="Song playing" str_in_stepDescription="Song playing" str_in_stepName="Song playing">
+                    <ar:passedStep.str_in_reportId>
+                      <InArgument x:TypeArguments="x:Int32">
+                        <CSharpValue x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="CSharpValue`1_15">reportIdLocal</CSharpValue>
+                      </InArgument>
+                    </ar:passedStep.str_in_reportId>
+                    <ar:passedStep.str_in_testId>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_16">testIdLocal</CSharpValue>
+                      </InArgument>
+                    </ar:passedStep.str_in_testId>
+                  </ar:passedStep>
+                </Sequence>
+              </uix:NCheckState.IfExists>
+              <uix:NCheckState.IfNotExists>
+                <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,621" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,179" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info">
+                    <ui:LogMessage.Message>
+                      <InArgument x:TypeArguments="x:Object">
+                        <CSharpValue x:TypeArguments="x:Object" sap2010:WorkflowViewState.IdRef="CSharpValue`1_17">"Failed to play song"</CSharpValue>
+                      </InArgument>
+                    </ui:LogMessage.Message>
+                  </ui:LogMessage>
+                  <ar:failedStep sap:VirtualizedContainerService.HintSize="416,378" sap2010:WorkflowViewState.IdRef="failedStep_1" str_in_actualStep="Failed to play song" str_in_expectedStep="Failed to play song" str_in_stepDescription="Failed to play song" str_in_stepName="Failed to play song">
+                    <ar:failedStep.str_in_reportId>
+                      <InArgument x:TypeArguments="x:Int32">
+                        <CSharpValue x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="CSharpValue`1_18">reportIdLocal</CSharpValue>
+                      </InArgument>
+                    </ar:failedStep.str_in_reportId>
+                    <ar:failedStep.str_in_testId>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_19">testIdLocal</CSharpValue>
+                      </InArgument>
+                    </ar:failedStep.str_in_testId>
+                  </ar:failedStep>
+                </Sequence>
+              </uix:NCheckState.IfNotExists>
+              <uix:NCheckState.Target>
+                <uix:TargetAnchorable ContentHash="Ptg96WNfUUiU_LyVeHaX1w" DesignTimeRectangle="490, 788, 636, 58" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Radhe Radhe Barsane Wali Radhe • Vipul' role='document' /&gt;&lt;ctrl name='Now playing bar' role='grouping' /&gt;&lt;ctrl name='Player controls' role='grouping' /&gt;" Guid="4450a420-d34a-4b4c-b38c-6b4a57ca0cce" InformativeScreenshot="c13f8921d75f70a70d96025c834b46fe.jpg" Reference="DYPvkBonIU-4vf0vScaosw/r-5bwCaMKk2q_dCooP9JlA" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Vipul - Radhe Radhe Barsane Wali Radhe' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NCheckState.Target>
+            </uix:NCheckState>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts 'grouping(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,282" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InteractionMode="HardwareEvents" ScopeIdentifier="c7e6130d-8c10-4d69-a8fd-e2d608a910ab" Shortcuts="[d(hk)][d(ctrl)][k(Down)][u(ctrl)][u(hk)][d(hk)][d(ctrl)][k(Down)][u(ctrl)][u(hk)][d(hk)][d(ctrl)][k(Down)][u(ctrl)][u(hk)][d(hk)][d(ctrl)][k(Down)][u(ctrl)][u(hk)]" Version="V5" />
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="452,170" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info">
+              <ui:LogMessage.Message>
+                <InArgument x:TypeArguments="x:Object">
+                  <CSharpValue x:TypeArguments="x:Object" sap2010:WorkflowViewState.IdRef="CSharpValue`1_20">"Volume decreased successfully"</CSharpValue>
+                </InArgument>
+              </ui:LogMessage.Message>
+            </ui:LogMessage>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.CloseMode>
+        <InArgument x:TypeArguments="uix:NAppCloseMode">
+          <CSharpValue x:TypeArguments="uix:NAppCloseMode" sap2010:WorkflowViewState.IdRef="CSharpValue`1_2">UiPath.UIAutomationNext.Enums.NAppCloseMode.Never</CSharpValue>
+        </InArgument>
+      </uix:NApplicationCard.CloseMode>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.OpenMode>
+        <InArgument x:TypeArguments="uix:NAppOpenMode">
+          <CSharpValue x:TypeArguments="uix:NAppOpenMode" sap2010:WorkflowViewState.IdRef="CSharpValue`1_3">UiPath.UIAutomationNext.Enums.NAppOpenMode.IfNotOpen</CSharpValue>
+        </InArgument>
+      </uix:NApplicationCard.OpenMode>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1616, 868" ContentHash="OIsvJ5rUREu0hjBQGxjO2g" FilePath="SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAThSURBVFhH1Vdbb1VFFC5KA0rvtOXM7L1XC5RSaGohhVal0kDSgiYFS2tp6W3ac9p6T3wxUR80Ijz45gWpxvim8fKgJkZjgibVgoqKF4zDxd4opRD4D59ZM7s95+yzq23hQVfyZe89s2atb2atWTM7Le3/IqRVDmn1IGn1Gmn1LWk1Rlpd98Hv3MZ9TawbHL9kIa3WkFaHSatJ0goLBOse4bFBe4sS0qqbtLoU4mChmCKteoJ2/1VIq+Wk1eshBpeKN0ir9KCfUPGdvx9i5Gbx4YJIkFbHQgbfKhwP+ksS0qojZBDonAKd7wVd6AVd7AP95YPfuY37gmPmR3fQrxHSKp+0mplTZAeXYhajfaA/ekA/dcI72Q5vuA3eN22g7w+BznRa/fEoaKofNOnrM+lU54xrpFVh0D8T4K0259wbaYf7Sj2cwe2Qe8sgtxVDljoQRREILwJBEYi1AnKzB3nPOjj7y+E8WQP3WAO8r1vt6jAhnkgqiSNB51mk1bTpHO2D93kzxDoJsTIHYmU2xB05cfB3IoLtd+ZAyELIXaVwX6yDN9IGmopZQnECvNLxYkVa7Z/rnIzBfWsvRFqGNZiRCyEKITe5ZqZydylkQxlk/UbIug2Q29ZClEiIwgKIVT4RJsHg96IInEer4f3QESRxIJFAfM+f6zXxdp+thfPIdrhv3w/vxEOgM102rmNR0EQMNBG1Bjk3TnfA+6IZ7tAeOI9VG6Iib7VdwcxciOVZkLUlVjeesPEdQVqNJMWISXAyzQyg6PrDoKuDNhk549nI7932yd+sd2XA6swMgC73G6Lex01wolUQTqFdzU0u6NcuO8b6OZVIYDyJAIOT51Q73ON74DxRY5KMZyGriiG3FNnnfSVw9pWbWbuv1tuVYgdMgjHVD+/LFrjP7ID3aVMwIScSCdxIcj4WhfdJk830FdkQyzIRScswELdlQtyeaZ5zbcsyrV6k0OSF+8JOs13ntiU/R6PJE9TqxvwExqNw32uEyMyDiBRA1qyD03qXWQn3uVq4z++0OfJ4tWk3MXfX2KRjMulZEMUCzlN3m9qRsOzzEkgNwfleeJ8dMEtovnkm0/02zrOYHrDtHPPhg6YGOM0VZtdw4nHsZcNGS4DzKtlHUghOphBgcOJdG4wXFE6+HztsBeRt9YufVNzPhDgRJ2PwTrTCiVVB5OcbQnSRCaTY/y6RQOoBdKHXzupwHZyerZC7NkBWEERxxBQaXnJZ5kLuWA+ncwvcl3fD+6rVlmQmw0SGD1rS4WfFUCIBvmolK0zG4LRUIJK2wsY1O88kpSz3ILcWQVYSxHpp97tJ0lUQq/PhNG6G924jaKzP1oxw54zmRAJciq8kKfB58ME+OE/fC/edB2wunO4A/ebXgLPdoJ87zay53xQgXiHeFelZcA5Vgv70T9FU51dT7o2k1UtJSjyYTzXez1z5+J1jyQZnwfHn9tmtdrbbHGCGSGVRsPAk4miSc59AQdJxvBSwM05cdsyrFT778OOYhbTqChmweDCR8Jkz/vmSyodEyKBbhTeD/lKEL47+BTI4+Gbx0YIupSw+Cb5KB40sFUMLdp4opJUirS6HGFwo+JbVF7S7KCGtIv4W5b+coIP5wLpHSSsRtLdkIa1yuXr5oeGzI/HnlA8zbuO+FtIqLzj+Pyt/Ay/UID3Mu7GcAAAAAElFTkSuQmCC" InformativeScreenshot="418e6ebd599dfb3f9f61a52b3dac15b6.jpg" Reference="DYPvkBonIU-4vf0vScaosw/5OhDZnfcuEeaglAN_OukhA" Selector="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" Version="V2">
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

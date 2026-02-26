@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Spotify Free(4)",
+  "Type": "Screen",
+  "Id": "7ki4G-YO8EayPlKUNybi_w",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/TtYOAiKyi02o_MfkrHiLoQ",
+  "Created": "2026-02-25T11:42:36.2889572Z",
+  "Updated": "2026-02-25T11:42:36.2889572Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9QXu0n4wSEWRYL_S6-zKWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="411, 98, 207, 208" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Inner Peace - playlist by gae | Spotify' role='document' /&gt;&lt;ctrl name='Inner Peace - playlist by gae | Spotify' role='grouping' /&gt;&lt;ctrl name='Choose photo' role='menu button' /&gt;" Guid="53651520-1419-44b4-a3bc-c8943e3824fe" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6ceaa02eca830f0e4edddf2b2e544a06.jpg" xmlns="">0uHevjefkqUyNLuy3PWX3gw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Choose photo(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "9z9lXhajb0-GOOwsuU4esQ",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/9z9lXhajb0-GOOwsuU4esQ",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/CP3BoiUxskaCLeA8hNeRNA",
+  "Created": "2026-02-25T10:57:03.9655774Z",
+  "Updated": "2026-02-25T10:57:03.9655774Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Ptg96WNfUUiU_LyVeHaX1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="490, 788, 636, 58" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Radhe Radhe Barsane Wali Radhe • Vipul' role='document' /&gt;&lt;ctrl name='Now playing bar' role='grouping' /&gt;&lt;ctrl name='Player controls' role='grouping' /&gt;" Guid="4450a420-d34a-4b4c-b38c-6b4a57ca0cce" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Vipul - Radhe Radhe Barsane Wali Radhe' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c13f8921d75f70a70d96025c834b46fe.jpg" xmlns="">0PX6n8O78lUiq4PYYeXBqgQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

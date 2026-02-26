@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8ZXa38lwa0-gXNZUwUBLQQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1436, 811, 93, 12" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Radhe Radhe Barsane Wali Radhe - Single by Vipul | Spotify' role='document' /&gt;&lt;ctrl name='Now playing bar' role='grouping' /&gt;&lt;ctrl idx='12' role='grouping' /&gt;" Guid="cb1e6c0b-9446-4f17-8d01-18425d438b37" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7c5d26b7d82718b5f836b3fa4580d8d7.jpg" xmlns="">0ZY4yEffut0KwjWPrHpCwDQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">KeyboardShortcut</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZzbOVEsh7UeFbonqMGTVQw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b686bdd0-6d2f-49d6-bf29-db6ae97d9be5" CvTextArea="867, 219, 60, 18" CvTextArgument="Lakshya" CvType="Text" DesignTimeRectangle="868, 216, 59, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' /&gt;&lt;ctrl name='Songs' role='pane' /&gt;&lt;ctrl name='Songs search results' role='table' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='row' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='cell' /&gt;&lt;ctrl idx='2' role='grouping' /&gt;" Guid="9b2a605a-76c8-4282-9f0c-1625cd7c9aa5" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b686bdd0-6d2f-49d6-bf29-db6ae97d9be5" DesignTimeRectangle="816, 217, 40, 40" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Spotify – Search' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Songs' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Songs search results' role='table' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='row' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='cell' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan' /&gt;" Guid="c0549fa3-b508-476c-a30a-ce38a1f61de2" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bcd5d4ed714b2e211733e4eb7b9d1cf9.jpg" xmlns="">0pKdmE8uHtUm4H76jq3iaig</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

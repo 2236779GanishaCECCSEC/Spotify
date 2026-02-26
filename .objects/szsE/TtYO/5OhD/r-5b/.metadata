@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Player controls",
+  "Type": "Element",
+  "Id": "r-5bwCaMKk2q_dCooP9JlA",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/r-5bwCaMKk2q_dCooP9JlA",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/5OhDZnfcuEeaglAN_OukhA",
+  "Created": "2026-02-26T07:58:22.6764238Z",
+  "Updated": "2026-02-26T07:58:22.6764238Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

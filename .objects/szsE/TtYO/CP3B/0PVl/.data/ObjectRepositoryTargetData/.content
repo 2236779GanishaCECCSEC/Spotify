@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GpWjj9vwmUWmMmIDkgQd_A" Reference="DYPvkBonIU-4vf0vScaosw/0PVlpwTJCUKP557eVhd9XQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="34c48b9b-5672-48ea-8868-7ed9511a3684" DesignTimeRectangle="766, 375, 280, 124" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Lakshya - playlist by gae | Spotify' role='document' /&gt;&lt;ctrl name='Add an optional description' role='editable text' /&gt;" Guid="897b6e07-16c4-41d4-8991-7fc4fbdd8d8b" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="02213fbd1038c883316fc0ff382c41bf.jpg" xmlns="">0wBUzSrKGyUGUioA-teNLvQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

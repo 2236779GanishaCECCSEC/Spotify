@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Lakshya gae",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ZlZNpXTFAEShWMhKt1ZtLQ",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/ZlZNpXTFAEShWMhKt1ZtLQ",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "Created": "2026-02-26T07:07:39.2596538Z",
+  "Updated": "2026-02-26T07:07:39.2596538Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

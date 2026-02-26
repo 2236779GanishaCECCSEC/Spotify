@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JvCxgttpt0Ou1vRxKBFmOQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="df242cc8-bcbc-4cd5-b561-339bb6c64d6c" CvElementArea="1026, 337, 22, 22" CvType="Icon" DesignTimeRectangle="1029, 332, 16, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='document' /&gt;&lt;ctrl name='Inner peace ☮️' role='row' /&gt;&lt;ctrl name='Save to Your Library' role='cell' /&gt;&lt;ctrl name='Save to Your Library' role='push button' /&gt;" Guid="6c4c3b03-6d07-48da-98f3-0f5fdf0a8214" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABQAAAAkCAYAAACJ8xqgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKOSURBVEhL7VRbS6pREO335C1Ty7KLSPkgkQ9CalkEGSnqgyBRXiK8VN4qUSmKCrsg6Y9csQb8zvdpnofjefRh4bhnu2bWmtnOzM7O4n9iZvhgUkwJJ8eU8A8MBgPsdjvW19exubkJt9st8eLiIkwm08j9sYQ6nQ5WqxV+vx+np6e4vr5Gq9USMOYZcwsLCyNkI4QkW11dRSKRQKfTwcvLC+7u7nB1dYVisSjx6+srnp6e5A471uv14wltNhuy2Sze3t6Qy+UQCATgcrmk4/n5eYl3d3cl9/DwgPPzc6ytrf1OyEonJyf4+vpCOBzWSKKfat/obSQSERui0SgsFsso4crKisikR+ofs7OdnR0cHBxo5HE4vFur1eDxeEYJ9/b2pDuHw6EkiaWlJZF4c3MDs9msyW1vb+P+/l6K0X8NIX/UbDaVy+yS/mxtbQkZB8LV4dAGEimdw0omk+K/hpATvbi4kHhubg6Hh4cip9Fo4PPzE91uF7e3t6hUKjg6OpKCRqMRmUwGpVIJTqdTS/j+/o7Ly0uFkBPmulSrVcnRjnK5jEKhgP39fSHjsEjIItwADSGrt9ttiekHZXHPKJkLTcl8MbSBa8R79JeSadfAe4UwlUrh+/sbGxsbio/E8vKyWPHbUHw+nyx5PB6XbdAQsnq/35du1OtB+V6vF8FgUHPOgVDu8/OzEA9yCiH94GL3ej355HeeUz4HQGJ1kePjYxlkLBZTutMQEvQmnU7LRPkE2YU6T9BX3uGg+PT4INT5kX8bkoZCIXnPHx8fqNfrODs7k1fBmGePj4+yVty9wUKPJSQol1PjvuXzeZHGAoxJxC4HlgzjV8IBWJ1mqzHc0TD+SvgvmBJOjinh5PgB8+K6bJpIJTwAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="599, 316, 458, 64" FullSelectorArgument="&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='document' /&gt;&lt;ctrl name='Inner peace ☮️' role='row' /&gt;&lt;ctrl role='grouping' /&gt;" Guid="46eb7515-5563-4129-b9d5-3d8b31e7e2b4" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d13a2af75ccabb232d79964decf75a6e.jpg" xmlns="">0eon8YhZGkEOKLyA3H4yn0w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

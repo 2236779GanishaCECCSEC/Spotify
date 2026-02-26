@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="WFp_AHAXV0SUAmVPj2AXbQ" Reference="DYPvkBonIU-4vf0vScaosw/s21V4VPrvk2gOuMSEc4FcQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="32, 406, 336, 64" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Lakshya - playlist by gae | Spotify' role='document' /&gt;&lt;ctrl name='Main' role='grouping' /&gt;&lt;ctrl name='Your Library' role='table' /&gt;&lt;ctrl name='Inner peace ☮️ (2)' role='row' /&gt;&lt;ctrl name='Inner peace ☮️ (2)' role='cell' /&gt;&lt;ctrl name='Inner peace ☮️ (2)' role='grouping' /&gt;&lt;ctrl name='Inner peace ☮️ (2) Playlist • gae' role='push button' /&gt;" Guid="2065f253-ae2b-4a19-95fe-e5cf5606d867" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="8249129d0798c9e7122fa01c66932933.jpg" xmlns="">0bcIWXHGQ10u6sAbgdO5N7A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Playlist",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "Jbkh6vloIUykFoq13k1TVg",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/Jbkh6vloIUykFoq13k1TVg",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "Created": "2026-02-25T13:45:03.1953919Z",
+  "Updated": "2026-02-25T13:45:03.1953919Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

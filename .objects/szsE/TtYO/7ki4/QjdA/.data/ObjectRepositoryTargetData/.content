@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TzCj3xGFKUS8OZnDK_vakw" Reference="DYPvkBonIU-4vf0vScaosw/QjdAYbM0KkyAdhOXbxY_yA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fabcb026-b1c0-4902-ad13-7e56a2a5b6fc" CvElementArea="1212, 363, 18, 20" CvTextArea="997, 366, 42, 16" CvTextArgument="Songs" CvType="ArrowButton" DesignTimeRectangle="986, 353, 251, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Songs' role='menu item' /&gt;" Guid="752216d6-ff60-49e2-aa91-613d6ef86aee" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="25aba918fc67b66c6a1a3bbf2385b847.jpg" xmlns="">0qgexV_zSJ0-J5HsBVfP28Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

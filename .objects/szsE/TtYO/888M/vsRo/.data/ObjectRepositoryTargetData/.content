@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vTmRvDJVkkqBVdCyqVY6IA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="5e52297e-da41-4f15-abd3-5aa5f9345d07" CvTextArea="638, 24, 97, 18" CvTextArgument="bapu Zimidar" CvType="Text" DesignTimeRectangle="591, 8, 474, 48" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify - Web Player: Music for everyone' role='document' /&gt;&lt;ctrl name='What do you want to play?' role='combo box' /&gt;" Guid="3e075fca-2495-4c82-83cc-5492c629ea4e" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5e52297e-da41-4f15-abd3-5aa5f9345d07" DesignTimeRectangle="535, 8, 48, 48" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Spotify - Web Player: Music for everyone' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Home' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Home' /&gt;" Guid="c33d403e-e911-4577-b2b3-566b4ad4f376" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4dfb0db6648205333daa6599bfdc12fe.jpg" xmlns="">03cY7-BuvmEGp9nwdraF6GA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">KeyboardShortcut</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

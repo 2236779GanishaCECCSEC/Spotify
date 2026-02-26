@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Inner Peace gae",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "9Xa4AG1TUECuhclODjd-vQ",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/9Xa4AG1TUECuhclODjd-vQ",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "Created": "2026-02-26T07:01:22.8750873Z",
+  "Updated": "2026-02-26T07:01:22.8750873Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

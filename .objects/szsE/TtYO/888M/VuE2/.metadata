@@ -1,0 +1,14 @@
+﻿{
+  "Name": "bapu zimidar",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "VuE2g5CxT0WCJoDl6g15eg",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/VuE2g5CxT0WCJoDl6g15eg",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/888M5At07kq_Fa8_FjgE9w",
+  "Created": "2026-02-25T07:12:40.0294199Z",
+  "Updated": "2026-02-25T07:12:40.0294199Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

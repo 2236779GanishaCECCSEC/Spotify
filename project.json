@@ -1,0 +1,102 @@
+{
+  "name": "Spotify",
+  "projectId": "3963b30f-a330-47c4-9c9f-0f1d00fa70bd",
+  "description": "Test Automation Project",
+  "main": "Main.xaml",
+  "dependencies": {
+    "atuipath_utilities": "[1.0.8]",
+    "UiPath.Excel.Activities": "[3.4.0-preview]",
+    "UiPath.System.Activities": "[25.12.0-preview]",
+    "UiPath.Testing.Activities": "[25.10.0]",
+    "UiPath.UIAutomation.Activities": "[25.10.26]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.185.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Tests",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "f9bd2bd1-f55f-4934-830c-6617afa5c45d",
+        "testCaseType": "TestCase",
+        "fileName": "TestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "05efa0c2-ec78-4859-b383-882bc38871c2",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "create playlist.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "b08a9bc4-de53-4d98-b42a-7bf4ade17e54",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "search song.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "32e4150b-f04f-415a-bbdf-49f3aa8f1032",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "edit profile.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "b0f6bfca-fcd1-44d4-a3a2-4f38eb488df7",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCase1.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "a28a29e5-4827-4a57-bc43-64896992c2d6",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "play song.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "1c58ebe2-7d97-4169-80cf-8ecb30f02133",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "main.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "CSharp",
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

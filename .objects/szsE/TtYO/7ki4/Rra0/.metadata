@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Your Episodes Pinned Pl…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Rra0J-4_Z0KF_wv3tpx-6g",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/Rra0J-4_Z0KF_wv3tpx-6g",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/7ki4G-YO8EayPlKUNybi_w",
+  "Created": "2026-02-25T13:58:38.3719633Z",
+  "Updated": "2026-02-25T13:58:38.3719633Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

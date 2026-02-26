@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Save to Your Library(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "8wPX7WR_mUWrYCN70Ky9AQ",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/8wPX7WR_mUWrYCN70Ky9AQ",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/888M5At07kq_Fa8_FjgE9w",
+  "Created": "2026-02-25T08:04:36.3551637Z",
+  "Updated": "2026-02-25T08:04:36.3551637Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

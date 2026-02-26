@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="G6Yn_q-_jUSS13GGewm00A" Reference="DYPvkBonIU-4vf0vScaosw/Y9uAMM44QkKX9L8pa_QopQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="7a1d28c5-545b-43b0-a77f-6ad524dcf7ed" CvTextArea="368, 141, 53, 13" CvTextArgument="Rename" CvType="Text" DesignTimeRectangle="329, 128, 169, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify - Web Player: Music for everyone' role='document' /&gt;&lt;ctrl name='Rename' role='menu item' /&gt;" Guid="4bf62c58-f7d3-4b9c-9512-cf8b2cd7d1b1" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e7460f720a8369ff562cc27071f27604.jpg" xmlns="">0n7k2SyX9g06cVyNvc8kYcg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

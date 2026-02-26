@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zkQxnudhhkOj8Hbq6kQ-qQ" Reference="DYPvkBonIU-4vf0vScaosw/OJf5YNYKO0auAdGwMUQ2eQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="457042ef-fc4a-4b2e-9494-59d05a45e3cf" DesignTimeRectangle="1206, 228, 17, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' /&gt;&lt;ctrl name='Songs' role='pane' /&gt;&lt;ctrl name='Songs search results' role='table' /&gt;&lt;ctrl name='Play Inner Peace by Santhosh Narayanan Inner Peace Santhosh Nara*' role='row' /&gt;&lt;ctrl name='Add to Liked Songs 3:08 More options for Inner Peace by Santhosh*' role='cell' /&gt;&lt;ctrl name='More options for Inner Peace by Santhosh Narayanan' role='menu button' /&gt;" Guid="4398f4cb-3b31-405a-b50b-0a12527a2a42" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="01ae3b6ab164f3a332a19503a31e9510.jpg" xmlns="">0Fju5xh62aEaMIUDJsIw8Iw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PZtEPxfgZEydCWh1_hq7ug" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e6bac49d-3322-4609-90ea-cc614153e5e7" CvTextArea="1190, 363, 79, 16" CvTextArgument="New playlist" CvType="Text" DesignTimeRectangle="1190, 360, 79, 20" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl idx='2' name='New playlist' role='menu item' /&gt;&lt;ctrl role='grouping' /&gt;" Guid="9306691c-9350-4dab-af47-6736f6a1ce17" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e6bac49d-3322-4609-90ea-cc614153e5e7" DesignTimeRectangle="1150, 350, 155, 40" FuzzySelectorArgument="&lt;ctrl name='Spotify – Search' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='' name='New playlist' role='menu item' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' matching:name='fuzzy' fuzzylevel:name='0.0' check:text='New playlist' /&gt;" Guid="b97f9bbe-545c-467e-b723-c0f7081819e2" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset Position="TopRight" X="-39" Y="9" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="deb04ce5dd5d459bb1ff9d67de453fd0.jpg" xmlns="">0jl4bYprNcUaSggUF1DeXAQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

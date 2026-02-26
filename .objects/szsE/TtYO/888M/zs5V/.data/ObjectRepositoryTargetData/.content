@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xoJzaen0cEqrKzKNM3KUvw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1408, 221, 17, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' /&gt;&lt;ctrl name='Songs' role='pane' /&gt;&lt;ctrl name='Songs search results' role='table' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='row' /&gt;&lt;ctrl name='Add to Liked Songs 6:15 More options for Lakshya by Shankar-Ehsa*' role='cell' /&gt;&lt;ctrl name='Add to Liked Songs' role='push button' /&gt;" Guid="f489cf37-e247-4e44-b207-24f5397ccda7" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0dce6a5ef4d3c9e28764e819d93f746c.jpg" xmlns="">0FiUafyii5Eq5wvt7DE91rw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

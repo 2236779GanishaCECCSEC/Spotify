@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Npgjee_ssUirk-5Cyijuzg" Reference="DYPvkBonIU-4vf0vScaosw/Jbkh6vloIUykFoq13k1TVg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="9e0b033e-abf0-4720-b67a-db42dbe7024d" CvTextArea="89, 233, 104, 18" CvTextArgument="Your Episodes" CvType="Text" DesignTimeRectangle="91, 230, 102, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify - Web Player: Music for everyone' role='document' /&gt;&lt;ctrl name='Main' role='grouping' /&gt;&lt;ctrl name='Your Library' role='table' /&gt;&lt;ctrl name='Your Episodes' role='row' /&gt;&lt;ctrl name='Your Episodes' role='cell' /&gt;&lt;ctrl name='Your Episodes' role='grouping' /&gt;&lt;ctrl idx='2' role='grouping' /&gt;" Guid="22f089c5-12b2-494b-b671-498ce5e901e0" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f9b61813f4e5eefa0e19ed15746fba45.jpg" xmlns="">0nRUsHGxtG0iWt2i2bdME4A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Zy_BsZK0ZESo65BCowfNyA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="08640147-adea-458e-9c17-e5564cf57ec6" CvElementArea="1123, 357, 16, 20" CvTextArea="907, 362, 40, 13" CvTextArgument="songs" CvType="ArrowButton" DesignTimeRectangle="896, 346, 251, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='songs' role='menu item' /&gt;" Guid="873e51d5-5862-4635-b24e-afe36e409f4b" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="08640147-adea-458e-9c17-e5564cf57ec6" DesignTimeRectangle="1057, 322, 121, 54" ElementType="Cell" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' /&gt;&lt;ctrl name='Songs' role='pane' /&gt;&lt;ctrl name='Songs search results' role='table' /&gt;&lt;ctrl name='Play Kandhon Se Milte Hain Kandhe by Shankar-Ehsaan-Loy, Shankar*' role='row' /&gt;&lt;ctrl name='Add to Liked Songs 5:40 More options for Kandhon Se Milte Hain K*' role='cell' /&gt;" Guid="ef6c3652-460d-4975-9629-9b40c4cd0204" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e4f43125218de0b7f46ab6abd917253e.jpg" xmlns="">0d_r3gwPgnECaWNPwFgnq4g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,259 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="TestCase1" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.ComponentModel</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="833,3929" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Spotify Free(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,3906" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,3660" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'combo box What do you w…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="53fce5e8-f037-4595-8f38-747d872eeec8" ContentHash="LTM-3F7kYkexv639UaT8Ig" CvTextArea="637, 24, 195, 18" CvTextArgument="What do you want to play?" CvType="Text" DesignTimeRectangle="591, 8, 474, 48" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify - Web Player: Music for everyone' role='document' /&gt;&lt;ctrl name='What do you want to play?' role='combo box' /&gt;" Guid="5c741790-61e3-4281-b21a-0e5587abd5bf" InformativeScreenshot="dd46a4eda461b50eb5be5979a1331d98.jpg" Reference="DYPvkBonIU-4vf0vScaosw/ozzE8he45ECx-TVJEEL65w" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="53fce5e8-f037-4595-8f38-747d872eeec8" DesignTimeRectangle="535, 8, 48, 48" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Spotify - Web Player: Music for everyone' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Home' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Home' /&gt;" Guid="3ef59ed8-1f68-4184-b2cd-90416393aea9" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'combo box What do you w…(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,250" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Text="enchanting flute" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="fVYYoMYWsUWVSXIegUi_VQ" DesignTimeRectangle="591, 8, 474, 48" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify - Web Player: Music for everyone' role='document' /&gt;&lt;ctrl name='What do you want to play?' role='combo box' /&gt;" Guid="71a528ac-1135-4a84-8a7f-e6d701cd9122" InformativeScreenshot="b66f38dd51ee078d07d96b876a6847e2.jpg" Reference="DYPvkBonIU-4vf0vScaosw/jfjW-p1ja0ai-iTSbb-F1w" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'grouping'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="RECMml6Ww0WGaYkpkUcDrw" DesignTimeRectangle="599, 316, 458, 64" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify - Web Player: Music for everyone' role='document' /&gt;&lt;ctrl name='Enchanting Flute' role='row' /&gt;&lt;ctrl role='grouping' /&gt;" Guid="3ad41741-fd92-46e7-a509-3476563ed05c" InformativeScreenshot="1eb952cfe3081a5c9caff8d22ff1b167.jpg" Reference="DYPvkBonIU-4vf0vScaosw/7Wy5yIenIEirFs1dcQuPfQ" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'More options for Inner …'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="rBfJl96bnUqWbLzXtEJ6kA" DesignTimeRectangle="696, 339, 33, 57" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='document' /&gt;&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='grouping' /&gt;&lt;ctrl name='More options for Inner peace ☮️' role='menu button' /&gt;" Guid="7a57c378-6cdc-42a4-aea3-bb32e6ba9e9b" InformativeScreenshot="56b6a8c6e6358a5f07b6c1b8747efe4b.jpg" Reference="DYPvkBonIU-4vf0vScaosw/B_U3twpBsk2oVdDGpkTAhg" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Parvati Boli Shankar Se'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="651aa4bb-990c-4b90-ba09-df77136f5ff7" ContentHash="D0HGbwHKskOyqobLO4I5og" DesignTimeRectangle="726, 635, 172, 55" ElementType="Cell" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='document' /&gt;&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='grouping' /&gt;&lt;ctrl name='Inner peace ☮️' role='table' /&gt;&lt;ctrl name='4 Play Parvati Boli Shankar Se by Hansraj Raghuwanshi, Bharat Ka*' role='row' /&gt;&lt;ctrl name='Parvati Boli Shankar Se' role='cell' /&gt;" Guid="069715d7-08cf-454c-af08-95559e8620f7" InformativeScreenshot="64845c9861a823d7c3077b0059c25a81.jpg" Reference="DYPvkBonIU-4vf0vScaosw/lVkmVylDAE26iiS6kbSBYw" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'songs(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="33b25e16-39bc-4fcf-a183-54ee3cf12c2e" ContentHash="yWsrpsV8UEmMdC4vcLyMCA" DesignTimeRectangle="974, 729, 250, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='document' /&gt;&lt;ctrl name='songs' role='menu item' /&gt;" Guid="d7ce8b9d-1a62-493f-b759-b4c12cf71357" InformativeScreenshot="7551aecddbc193cbb0939a7eb39f1064.jpg" Reference="DYPvkBonIU-4vf0vScaosw/DI_5AD6MrUKJDfwZbMSCrg" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'New playlist(3)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="63d3f3fe-41d9-4fdd-a5f3-5efaa0e86a02" ContentHash="-TRgVB3PQ06nkeLYYB_vEg" CvTextArea="1239, 744, 108, 18" CvTextArgument="+ New playlist" CvType="Text" DesignTimeRectangle="1228, 733, 154, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='document' /&gt;&lt;ctrl idx='2' name='New playlist' role='menu item' /&gt;" Guid="4eaeaef4-ed8b-4547-8e77-ec4600df7352" InformativeScreenshot="42ef6af7078ebf40f0673d610696bd47.jpg" Reference="DYPvkBonIU-4vf0vScaosw/zR7EbGcvDEun3udIa0PSPA" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Clear search field'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="mqGz-QOP1EeyUUzvmDsWfA" DesignTimeRectangle="964, 19, 48, 26" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='document' /&gt;&lt;ctrl name='Clear search field' role='push button' /&gt;" Guid="40489ea8-f096-489e-8a4c-2b3bb4b11cc5" InformativeScreenshot="c24f94bde2a06dda6ceb088c44e67329.jpg" Reference="DYPvkBonIU-4vf0vScaosw/1oiD98g1f0aTUG9kCvWeaw" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'combo box What do you w…(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="94919ef5-f11f-4101-bdd8-a3c775d987fa" ContentHash="olDioMH4Akq4t_AIqCrBgA" CvTextArea="637, 24, 195, 18" CvTextArgument="What do you want to play?" CvType="Text" DesignTimeRectangle="591, 8, 474, 48" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='What do you want to play?' role='combo box' /&gt;" Guid="6d1f0c28-f2de-494b-8960-3d136aa300a4" InformativeScreenshot="0b0b026c825f7aa1807f6a0b80856cf3.jpg" Reference="DYPvkBonIU-4vf0vScaosw/bfBsrPowN0G3NVP-o4xfOw" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="535, 8, 48, 48" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Spotify – Search' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Home' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Home' /&gt;" Guid="d0e6ce0f-0264-4059-b601-891fbd63221c" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'lakshya'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,250" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Text="lakshya" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CVScreenId="f89a856a-2005-48b5-8dc4-e9bef21a5298" ContentHash="uH4nx2oXUkWIZ8lFV2BWcQ" CvTextArea="638, 24, 56, 18" CvTextArgument="lakshya" CvType="Text" DesignTimeRectangle="591, 8, 474, 48" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='What do you want to play?' role='combo box' /&gt;" Guid="b822990b-5226-4f58-a05e-034b1255cbc4" InformativeScreenshot="e9b9f5e04b9138c6218b3404a8f1e462.jpg" Reference="DYPvkBonIU-4vf0vScaosw/NwN1QIoG3Ei3VYykLVtsSQ" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="535, 8, 48, 48" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Spotify – Search' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Home' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Home' /&gt;" Guid="60509b16-e4f3-41a1-97e1-55198ee75402" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts 'lakshya'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,333" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InteractionMode="HardwareEvents" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5">
+              <uix:NKeyboardShortcuts.Target>
+                <uix:TargetAnchorable CVScreenId="f89a856a-2005-48b5-8dc4-e9bef21a5298" ContentHash="uH4nx2oXUkWIZ8lFV2BWcQ" CvTextArea="638, 24, 56, 18" CvTextArgument="lakshya" CvType="Text" DesignTimeRectangle="591, 8, 474, 48" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='What do you want to play?' role='combo box' /&gt;" Guid="b822990b-5226-4f58-a05e-034b1255cbc4" InformativeScreenshot="e9b9f5e04b9138c6218b3404a8f1e462.jpg" Reference="DYPvkBonIU-4vf0vScaosw/NwN1QIoG3Ei3VYykLVtsSQ" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="535, 8, 48, 48" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Spotify – Search' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Home' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Home' /&gt;" Guid="60509b16-e4f3-41a1-97e1-55198ee75402" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NKeyboardShortcuts.Target>
+            </uix:NKeyboardShortcuts>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Lakshya'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="b686bdd0-6d2f-49d6-bf29-db6ae97d9be5" ContentHash="ZzbOVEsh7UeFbonqMGTVQw" CvTextArea="867, 219, 60, 18" CvTextArgument="Lakshya" CvType="Text" DesignTimeRectangle="868, 216, 59, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' /&gt;&lt;ctrl name='Songs' role='pane' /&gt;&lt;ctrl name='Songs search results' role='table' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='row' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='cell' /&gt;&lt;ctrl idx='2' role='grouping' /&gt;" Guid="9b2a605a-76c8-4282-9f0c-1625cd7c9aa5" InformativeScreenshot="bcd5d4ed714b2e211733e4eb7b9d1cf9.jpg" Reference="DYPvkBonIU-4vf0vScaosw/tzICwfyPe0eOVybCi5XhrQ" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="b686bdd0-6d2f-49d6-bf29-db6ae97d9be5" DesignTimeRectangle="816, 217, 40, 40" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='Spotify – Search' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Songs' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Songs search results' role='table' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='row' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='cell' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan' /&gt;" Guid="c0549fa3-b508-476c-a30a-ce38a1f61de2" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Add to Liked Songs(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="xoJzaen0cEqrKzKNM3KUvw" DesignTimeRectangle="1408, 221, 17, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' /&gt;&lt;ctrl name='Songs' role='pane' /&gt;&lt;ctrl name='Songs search results' role='table' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='row' /&gt;&lt;ctrl name='Add to Liked Songs 6:15 More options for Lakshya by Shankar-Ehsa*' role='cell' /&gt;&lt;ctrl name='Add to Liked Songs' role='push button' /&gt;" Guid="f489cf37-e247-4e44-b207-24f5397ccda7" InformativeScreenshot="0dce6a5ef4d3c9e28764e819d93f746c.jpg" Reference="DYPvkBonIU-4vf0vScaosw/zs5VOD4FBku28XOK-HBI-Q" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'More options for Lakshy…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_11" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="rmwu7sWhhkejN0I-FjSt9A" DesignTimeRectangle="1161, 221, 17, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' /&gt;&lt;ctrl name='Songs' role='pane' /&gt;&lt;ctrl name='Songs search results' role='table' /&gt;&lt;ctrl name='Play Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadevan Lakshya Sh*' role='row' /&gt;&lt;ctrl name='Add to playlist 6:15 More options for Lakshya by Shankar-Ehsaan-*' role='cell' /&gt;&lt;ctrl name='More options for Lakshya by Shankar-Ehsaan-Loy, Shankar Mahadeva*' role='menu button' /&gt;" Guid="2fd30a88-0878-40e4-b6be-70333646e8a9" InformativeScreenshot="267d38c64fef6a114406e6b78c738339.jpg" Reference="DYPvkBonIU-4vf0vScaosw/Tz5JmVRbiEql-4R7-hDfKw" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Add to playlist(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_12" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="ad251a18-9233-41d3-a8b9-fbbdf6b351c3" ContentHash="3FXVsLeWMU6O62cg8ObxxQ" DesignTimeRectangle="1166, 265, 270, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Add to playlist' role='menu item' /&gt;" Guid="44793a5a-8fa2-49ef-9fcf-9993edb6531b" InformativeScreenshot="7d6f3f204651189b415942c6cc44c944.jpg" Reference="DYPvkBonIU-4vf0vScaosw/aYudcXSM-E633HRrX0LAfg" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'songs(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_13" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="08640147-adea-458e-9c17-e5564cf57ec6" ContentHash="Zy_BsZK0ZESo65BCowfNyA" CvElementArea="1123, 357, 16, 20" CvTextArea="907, 362, 40, 13" CvTextArgument="songs" CvType="ArrowButton" DesignTimeRectangle="896, 346, 251, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='songs' role='menu item' /&gt;" Guid="873e51d5-5862-4635-b24e-afe36e409f4b" InformativeScreenshot="e4f43125218de0b7f46ab6abd917253e.jpg" Reference="DYPvkBonIU-4vf0vScaosw/AO_mk9LAl0yam048v2JA2g" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="08640147-adea-458e-9c17-e5564cf57ec6" DesignTimeRectangle="1057, 322, 121, 54" ElementType="Cell" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl name='Spotify – Search' role='grouping' /&gt;&lt;ctrl name='Songs' role='pane' /&gt;&lt;ctrl name='Songs search results' role='table' /&gt;&lt;ctrl name='Play Kandhon Se Milte Hain Kandhe by Shankar-Ehsaan-Loy, Shankar*' role='row' /&gt;&lt;ctrl name='Add to Liked Songs 5:40 More options for Kandhon Se Milte Hain K*' role='cell' /&gt;" Guid="ef6c3652-460d-4975-9629-9b40c4cd0204" SearchSteps="Selector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'New playlist(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,189" sap2010:WorkflowViewState.IdRef="NClick_14" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5e3b1af6-2df4-4891-ab9a-e47897f898e1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="qxXxqgzJ9UCSb6y8ecO_fA" DesignTimeRectangle="1150, 350, 155, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Spotify – Search' role='document' /&gt;&lt;ctrl idx='2' name='New playlist' role='menu item' /&gt;" Guid="9df94aee-c8f9-40d2-a466-74f0ee4e4b25" InformativeScreenshot="814f6cc2be63e30547e9f836e151bac5.jpg" Reference="DYPvkBonIU-4vf0vScaosw/60D6xlfQSkiC62_FMWH4eA" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="0, 0, 1600, 852" ContentHash="2iCHfkoa4kur2NgTVjDKwQ" FilePath="SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAThSURBVFhH1Vdbb1VFFC5KA0rvtOXM7L1XC5RSaGohhVal0kDSgiYFS2tp6W3ac9p6T3wxUR80Ijz45gWpxvim8fKgJkZjgibVgoqKF4zDxd4opRD4D59ZM7s95+yzq23hQVfyZe89s2atb2atWTM7Le3/IqRVDmn1IGn1Gmn1LWk1Rlpd98Hv3MZ9TawbHL9kIa3WkFaHSatJ0goLBOse4bFBe4sS0qqbtLoU4mChmCKteoJ2/1VIq+Wk1eshBpeKN0ir9KCfUPGdvx9i5Gbx4YJIkFbHQgbfKhwP+ksS0qojZBDonAKd7wVd6AVd7AP95YPfuY37gmPmR3fQrxHSKp+0mplTZAeXYhajfaA/ekA/dcI72Q5vuA3eN22g7w+BznRa/fEoaKofNOnrM+lU54xrpFVh0D8T4K0259wbaYf7Sj2cwe2Qe8sgtxVDljoQRREILwJBEYi1AnKzB3nPOjj7y+E8WQP3WAO8r1vt6jAhnkgqiSNB51mk1bTpHO2D93kzxDoJsTIHYmU2xB05cfB3IoLtd+ZAyELIXaVwX6yDN9IGmopZQnECvNLxYkVa7Z/rnIzBfWsvRFqGNZiRCyEKITe5ZqZydylkQxlk/UbIug2Q29ZClEiIwgKIVT4RJsHg96IInEer4f3QESRxIJFAfM+f6zXxdp+thfPIdrhv3w/vxEOgM102rmNR0EQMNBG1Bjk3TnfA+6IZ7tAeOI9VG6Iib7VdwcxciOVZkLUlVjeesPEdQVqNJMWISXAyzQyg6PrDoKuDNhk549nI7932yd+sd2XA6swMgC73G6Lex01wolUQTqFdzU0u6NcuO8b6OZVIYDyJAIOT51Q73ON74DxRY5KMZyGriiG3FNnnfSVw9pWbWbuv1tuVYgdMgjHVD+/LFrjP7ID3aVMwIScSCdxIcj4WhfdJk830FdkQyzIRScswELdlQtyeaZ5zbcsyrV6k0OSF+8JOs13ntiU/R6PJE9TqxvwExqNw32uEyMyDiBRA1qyD03qXWQn3uVq4z++0OfJ4tWk3MXfX2KRjMulZEMUCzlN3m9qRsOzzEkgNwfleeJ8dMEtovnkm0/02zrOYHrDtHPPhg6YGOM0VZtdw4nHsZcNGS4DzKtlHUghOphBgcOJdG4wXFE6+HztsBeRt9YufVNzPhDgRJ2PwTrTCiVVB5OcbQnSRCaTY/y6RQOoBdKHXzupwHZyerZC7NkBWEERxxBQaXnJZ5kLuWA+ncwvcl3fD+6rVlmQmw0SGD1rS4WfFUCIBvmolK0zG4LRUIJK2wsY1O88kpSz3ILcWQVYSxHpp97tJ0lUQq/PhNG6G924jaKzP1oxw54zmRAJciq8kKfB58ME+OE/fC/edB2wunO4A/ebXgLPdoJ87zay53xQgXiHeFelZcA5Vgv70T9FU51dT7o2k1UtJSjyYTzXez1z5+J1jyQZnwfHn9tmtdrbbHGCGSGVRsPAk4miSc59AQdJxvBSwM05cdsyrFT778OOYhbTqChmweDCR8Jkz/vmSyodEyKBbhTeD/lKEL47+BTI4+Gbx0YIupSw+Cb5KB40sFUMLdp4opJUirS6HGFwo+JbVF7S7KCGtIv4W5b+coIP5wLpHSSsRtLdkIa1yuXr5oeGzI/HnlA8zbuO+FtIqLzj+Pyt/Ay/UID3Mu7GcAAAAAElFTkSuQmCC" InformativeScreenshot="32ee958bf7ed51e03b01d092e9edc844.jpg" Reference="DYPvkBonIU-4vf0vScaosw/888M5At07kq_Fa8_FjgE9w" Selector="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

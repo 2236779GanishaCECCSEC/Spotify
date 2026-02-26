@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Uf3dOotR80isWCw8_2bpuQ" Reference="DYPvkBonIU-4vf0vScaosw/8y0yy_1zQ0ibqJXpotI04w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="7eccc717-966a-4b1c-a3a6-643af25d519a" CvTextArea="62, 318, 43, 12" CvTextArgument="Pictures" CvType="Text" DesignTimeRectangle="61, 309, 46, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Explorer Pane' cls='DirectUIHWND' /&gt;&lt;wnd aaname='Control Host' cls='NamespaceTreeControl' title='Namespace Tree Control' /&gt;&lt;wnd ctrlid='100' title='Navigation Pane' /&gt;&lt;ctrl name='Pictures (pinned)' role='outline item' /&gt;" Guid="b952167c-b225-402a-ae2c-49e95585137e" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Open' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="dff526eee7eb084897f4fcf423f1cfd0.jpg" xmlns="">0XKE0BKWQoUmnPOkA9HO2qg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

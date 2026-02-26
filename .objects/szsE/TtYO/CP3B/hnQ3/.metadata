@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Lakshya",
+  "Type": "Element",
+  "Id": "hnQ3X-7x-EygLt2rJvO6RA",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/hnQ3X-7x-EygLt2rJvO6RA",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/CP3BoiUxskaCLeA8hNeRNA",
+  "Created": "2026-02-25T10:46:02.189968Z",
+  "Updated": "2026-02-25T10:46:02.189968Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

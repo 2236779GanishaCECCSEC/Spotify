@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Mouse Scroll 'Desktop'(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "jSwq-uRlRk2n6y6x7Rca6g",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/jSwq-uRlRk2n6y6x7Rca6g",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/5E29DgJnN0KyIXugcr4N6A",
+  "Created": "2026-02-25T08:55:04.7216899Z",
+  "Updated": "2026-02-25T08:55:04.7216899Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

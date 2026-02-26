@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Your Library",
+  "Type": "Element",
+  "Id": "opFJYDYngEqWtsgf4Q_2QQ",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/opFJYDYngEqWtsgf4Q_2QQ",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/CP3BoiUxskaCLeA8hNeRNA",
+  "Created": "2026-02-25T12:28:23.7959098Z",
+  "Updated": "2026-02-25T12:28:23.7959098Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

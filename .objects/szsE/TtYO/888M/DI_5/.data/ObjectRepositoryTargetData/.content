@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lqvqRk74fEWikPRTWE5Ncw" Reference="DYPvkBonIU-4vf0vScaosw/DI_5AD6MrUKJDfwZbMSCrg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="af482d24-b48d-41e1-a015-24121e18cc86" DesignTimeRectangle="731, 647, 195, 55" ElementType="Cell" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='document' /&gt;&lt;ctrl name='Inner peace ☮️ - playlist by Charan | Spotify' role='grouping' /&gt;&lt;ctrl name='Inner peace ☮️' role='table' /&gt;&lt;ctrl name='4 Play Parvati Boli Shankar Se by Hansraj Raghuwanshi, Bharat Ka*' role='row' /&gt;&lt;ctrl name='Parvati Boli Shankar Se' role='cell' /&gt;" Guid="57ac7335-df3b-4284-a333-379a7c393006" ScopeSelectorArgument="&lt;wnd app='spotify.exe' appid='SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify' title='Spotify Free' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c19e03c44ff56d5ef74449aea7caf8d1.jpg" xmlns="">0nqdxYKzXHkuEgARL39lNFw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

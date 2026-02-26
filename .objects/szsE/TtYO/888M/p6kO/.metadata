@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Add to playlist",
+  "Type": "Element",
+  "Id": "p6kO9s8vB0Kuijy4c1QO-g",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/p6kO9s8vB0Kuijy4c1QO-g",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/888M5At07kq_Fa8_FjgE9w",
+  "Created": "2026-02-25T06:46:46.4632177Z",
+  "Updated": "2026-02-25T06:46:46.4632177Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

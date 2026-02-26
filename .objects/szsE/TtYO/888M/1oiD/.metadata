@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Clear search field",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "1oiD98g1f0aTUG9kCvWeaw",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/1oiD98g1f0aTUG9kCvWeaw",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/888M5At07kq_Fa8_FjgE9w",
+  "Created": "2026-02-25T08:00:44.6697512Z",
+  "Updated": "2026-02-25T08:00:44.6697512Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

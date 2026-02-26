@@ -1,0 +1,14 @@
+﻿{
+  "Name": "flower(2)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "zYixRSxAZEmW0IB-0QuCUQ",
+  "Reference": "DYPvkBonIU-4vf0vScaosw/zYixRSxAZEmW0IB-0QuCUQ",
+  "ParentRef": "DYPvkBonIU-4vf0vScaosw/CP3BoiUxskaCLeA8hNeRNA",
+  "Created": "2026-02-26T10:02:23.5693559Z",
+  "Updated": "2026-02-26T10:02:23.5693559Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
